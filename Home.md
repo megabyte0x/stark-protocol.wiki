@@ -1,1 +1,1 @@
-Welcome to the friends_indeed wiki!
+Welcome to the **STARK PROTOCOL** wiki!
