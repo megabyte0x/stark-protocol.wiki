@@ -1,5 +1,3 @@
-# User Flow
-
 The User will be in the **[STARK PROTOCOL]()** which will be same as the AAVE.
 But in this PROTOCOL it will have the ability to request for the assets in the following  manners :-
 
